@@ -1,8 +1,8 @@
 # LabAPI_QueryServer
 
-[![GitHub release](https://flat.badgen.net/github/release/TASA-Ed/LabAPI_SuicideCommand)](https://github.com/TASA-Ed/LabAPI_SuicideCommand/releases)
+[![GitHub release](https://flat.badgen.net/github/release/TASA-Ed/LabAPI_QueryServer)](https://github.com/TASA-Ed/LabAPI_QueryServer/releases)
 [![LabAPI Version](https://flat.badgen.net/static/LabAPI/v1.1.4)](https://github.com/northwood-studios/LabAPI)
-[![License](https://flat.badgen.net/github/license/TASA-Ed/LabAPI_SuicideCommand/)](https://github.com/TASA-Ed/LabAPI_SuicideCommand/blob/master/LICENSE)
+[![License](https://flat.badgen.net/github/license/TASA-Ed/LabAPI_QueryServer/)](https://github.com/TASA-Ed/LabAPI_QueryServer/blob/master/LICENSE)
 
 A LabAPI plugin that launches a local HTTP query server for querying game round information.
 
