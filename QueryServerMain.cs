@@ -38,7 +38,7 @@ public class QueryServerMain : Plugin {
     /// <summary>
     /// 插件描述。
     /// </summary>
-    public override string Description => "Set up a local query server to provide an API for retrieving round information.";
+    public override string Description => "Launches a local HTTP query server for querying game round information.";
     /// <summary>
     /// 插件作者。
     /// </summary>
@@ -178,11 +178,11 @@ public class QueryServerMain : Plugin {
 public class QueryServerConfig {
     // 所有配置必须为可 set
     /// <summary>
-    /// 为 0 时默认监听 LocalAdmin （服务端）的端口。
+    /// HttpListener 监听的端口，为 0 时默认监听 LocalAdmin （服务端）的端口。
     /// </summary>
     public ushort QueryServerPort { get; set; } = 0;
     /// <summary>
-    /// dotnet 的 HttpListener 监听地址，监听所有时应设置为 * 。
+    /// HttpListener 监听的地址，监听所有时应设置为 * 。
     /// </summary>
     public string QueryServerHost { get; set; } = "127.0.0.1";
     /// <summary>
