@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="LabAPI_QueryServer.csproj" Id="a9af8735-0854-4d7d-ae19-32ed574339f5">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
