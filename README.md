@@ -26,7 +26,7 @@ If everything is normal, it will return:
 
 一切正常的话，将会返回：
 
-```json
+```jsonc
 {
     "name":"My Server Name",
     "port":7777,
@@ -36,8 +36,9 @@ If everything is normal, it will return:
         // or [] 或 []
         "list":[
             {
-                "Nickname":"德二吹风机D2s",
-                "RemoteAdminAccess":true
+                "name": "德二吹风机D2s",
+                "is_admin": true,
+                "is_dummy": false
             }
         ],
         "admins":1
