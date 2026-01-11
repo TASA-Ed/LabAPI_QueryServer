@@ -46,7 +46,7 @@ public class QueryServerMain : Plugin {
     /// <summary>
     /// 插件版本。
     /// </summary>
-    public override Version Version => new(1, 0, 0, 0);
+    public override Version Version => new(1, 1, 0, 0);
 
     /// <summary>
     /// 需要的 LabApi 版本。
@@ -126,7 +126,11 @@ public class QueryServerMain : Plugin {
                 var playerList = Player.ReadyList.ToList();
                 object[] list = [];
                 if (playerList.Any()) 
-                    list = playerList.Select(p => new { p.Nickname, p.RemoteAdminAccess }).ToArray<object>();
+                    list = playerList.Select(p => new {
+                        name = p.Nickname,
+                        is_admin = p.RemoteAdminAccess,
+                        is_dummy = p.IsDummy
+                    }).ToArray<object>();
                 // 构造响应对象
                 responseObj = new {
                     // 服务器信息
