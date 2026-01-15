@@ -62,7 +62,7 @@ If a request is made while the server is not fully started:
 ```json
 {
     "data":"The server has not yet fully started. Please try again later.",
-    "success":true
+    "success":false
 }
 ```
 
